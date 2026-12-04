@@ -1,0 +1,26 @@
+import{m as e,n as t,r as n,u as r}from"./index-CEpJSzlX.js";import{t as i}from"./CopyButton-DJP5Cku8.js";var a=e(r(),1),o=n(),s=[{id:`upper`,label:`UPPERCASE`},{id:`lower`,label:`lowercase`},{id:`title`,label:`Title Case`},{id:`sentence`,label:`Sentence case`},{id:`camel`,label:`camelCase`},{id:`pascal`,label:`PascalCase`},{id:`snake`,label:`snake_case`},{id:`kebab`,label:`kebab-case`},{id:`constant`,label:`CONSTANT_CASE`}],c=[{id:`sortAsc`,label:`Sort Lines A–Z`},{id:`sortDesc`,label:`Sort Lines Z–A`},{id:`dedupe`,label:`Remove Duplicate Lines`},{id:`removeBlank`,label:`Remove Empty Lines`},{id:`trimLines`,label:`Trim Whitespace`},{id:`reverseLines`,label:`Reverse Lines`}];function l(e){return e.replace(/([a-z0-9])([A-Z])/g,`$1 $2`).replace(/[_\-]+/g,` `).trim().split(/\s+/).filter(Boolean)}function u(e,t){switch(t){case`upper`:return e.toUpperCase();case`lower`:return e.toLowerCase();case`title`:return e.replace(/\b\w+/g,e=>e[0].toUpperCase()+e.slice(1).toLowerCase());case`sentence`:return e.toLowerCase().replace(/(^\s*\w|[.!?]\s+\w)/g,e=>e.toUpperCase());case`camel`:return e.split(`
+`).map(e=>l(e).map((e,t)=>t===0?e.toLowerCase():e[0].toUpperCase()+e.slice(1).toLowerCase()).join(``)).join(`
+`);case`pascal`:return e.split(`
+`).map(e=>l(e).map(e=>e[0].toUpperCase()+e.slice(1).toLowerCase()).join(``)).join(`
+`);case`snake`:return e.split(`
+`).map(e=>l(e).map(e=>e.toLowerCase()).join(`_`)).join(`
+`);case`kebab`:return e.split(`
+`).map(e=>l(e).map(e=>e.toLowerCase()).join(`-`)).join(`
+`);case`constant`:return e.split(`
+`).map(e=>l(e).map(e=>e.toUpperCase()).join(`_`)).join(`
+`);case`sortAsc`:return e.split(`
+`).sort((e,t)=>e.localeCompare(t)).join(`
+`);case`sortDesc`:return e.split(`
+`).sort((e,t)=>t.localeCompare(e)).join(`
+`);case`dedupe`:{let t=new Set;return e.split(`
+`).filter(e=>!t.has(e)&&(t.add(e),!0)).join(`
+`)}case`removeBlank`:return e.split(`
+`).filter(e=>e.trim().length>0).join(`
+`);case`trimLines`:return e.split(`
+`).map(e=>e.trim().replace(/[ \t]+/g,` `)).join(`
+`);case`reverseLines`:return e.split(`
+`).reverse().join(`
+`)}}var d=()=>{let[e,n]=a.useState(`Free Smart Tools
+free browser utilities
+Free Smart Tools
+fast_and_accessible`),[r,l]=a.useState(`Ready`),d=(e,r)=>{n(t=>u(t,e)),l(`Applied: ${r}`),t(`format_text`,`text-formatter`,{mode:e})};return(0,o.jsxs)(`div`,{className:`space-y-6`,children:[(0,o.jsxs)(`div`,{children:[(0,o.jsxs)(`div`,{className:`mb-2 flex flex-wrap items-center justify-between gap-2`,children:[(0,o.jsx)(`label`,{htmlFor:`text-formatter-input`,className:`text-sm font-semibold text-slate-900 dark:text-white`,children:`Input & Output Text`}),(0,o.jsxs)(`div`,{className:`flex items-center gap-2`,children:[(0,o.jsx)(`span`,{className:`text-xs text-slate-500 dark:text-slate-400`,children:r}),(0,o.jsx)(i,{text:e,label:`Copy Result`}),(0,o.jsx)(`button`,{type:`button`,onClick:()=>{n(``),l(`Cleared`)},disabled:!e,className:`min-h-[40px] rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-50 cursor-pointer dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800`,children:`Clear`})]})]}),(0,o.jsx)(`textarea`,{id:`text-formatter-input`,value:e,onChange:e=>n(e.target.value),rows:9,placeholder:`Paste text or a list of lines here, then pick a formatting action below...`,className:`w-full rounded-xl border border-slate-200 bg-white p-4 font-mono text-sm leading-relaxed text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:outline-none dark:border-slate-800 dark:bg-slate-950 dark:text-slate-100`})]}),(0,o.jsxs)(`div`,{className:`space-y-4`,children:[(0,o.jsxs)(`div`,{children:[(0,o.jsx)(`h2`,{className:`mb-2 text-xs font-semibold text-slate-600 dark:text-slate-400`,children:`Case Conversion`}),(0,o.jsx)(`div`,{className:`flex flex-wrap gap-2`,children:s.map(t=>(0,o.jsx)(`button`,{type:`button`,disabled:!e,onClick:()=>d(t.id,t.label),className:`min-h-[40px] rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2 text-xs font-medium text-slate-800 transition-colors hover:border-blue-300 hover:bg-blue-50 hover:text-blue-800 disabled:opacity-50 whitespace-nowrap shrink-0 cursor-pointer dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-blue-700 dark:hover:bg-blue-950/60 dark:hover:text-blue-300`,children:t.label},t.id))})]}),(0,o.jsxs)(`div`,{children:[(0,o.jsx)(`h2`,{className:`mb-2 text-xs font-semibold text-slate-600 dark:text-slate-400`,children:`Line Operations`}),(0,o.jsx)(`div`,{className:`flex flex-wrap gap-2`,children:c.map(t=>(0,o.jsx)(`button`,{type:`button`,disabled:!e,onClick:()=>d(t.id,t.label),className:`min-h-[40px] rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2 text-xs font-medium text-slate-800 transition-colors hover:border-blue-300 hover:bg-blue-50 hover:text-blue-800 disabled:opacity-50 whitespace-nowrap shrink-0 cursor-pointer dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-blue-700 dark:hover:bg-blue-950/60 dark:hover:text-blue-300`,children:t.label},t.id))})]})]})]})};export{d as TextFormatterTool};

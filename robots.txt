@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /free-smart-tools-Public/export
+Disallow: /free-smart-tools-Public/downloads/
+
+Sitemap: /free-smart-tools-Public/sitemap.xml
