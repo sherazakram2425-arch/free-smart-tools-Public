@@ -1,0 +1,6 @@
+{
+  "name": "Smart Mini Tools",
+  "description": "Fast, private, and 100% free browser-based mini tools for text, math, images, QR codes, passwords, and everyday tasks—no sign-ups or fees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
